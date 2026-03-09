@@ -92,7 +92,7 @@ namespace DotNetDz3
             tempPhone = mainListBox.SelectedItem as Phone;
             if (tempPhone == null)
             {
-                MessageBox.Show("Выберите элемент для редактирования!");
+                MessageBox.Show("Выберите элемент для редактирования");
                 return;
             }
             modelTextBox.Text = tempPhone.Title;
@@ -110,7 +110,7 @@ namespace DotNetDz3
         {
             if (string.IsNullOrEmpty(modelTextBox.Text) || string.IsNullOrEmpty(companyTextBox.Text))
             {
-                MessageBox.Show("Заполните поля Модель и Производитель");
+                MessageBox.Show("Заполните поля модель и производитель");
                 return;
             }
             if (!decimal.TryParse(priceTextBox.Text, out decimal price))
